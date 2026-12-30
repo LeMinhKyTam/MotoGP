@@ -1,0 +1,6 @@
+{
+  "name": "APEX 1000 — Superbike Racing",
+  "description": "Realistic 3D 1000cc superbike racing simulator with procedural PBR textures, dynamic lean physics, articulated rider, AI opponents, and synthesized inline-4 engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
